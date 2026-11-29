@@ -1,0 +1,21 @@
+{
+  "topics": [
+    {
+      "id": "common-factor",
+      "name": "提公因式（合成示例）",
+      "tracks": ["course-a", "course-b"],
+      "mapping": {
+        "course-a": {"scope": "textbook", "sections": ["A.1"], "sourceIds": ["synthetic-a"]},
+        "course-b": {"scope": "textbook", "sections": ["B.1"], "sourceIds": ["synthetic-b"]}
+      }
+    },
+    {
+      "id": "difference-of-squares",
+      "name": "平方差公式（合成示例）",
+      "tracks": ["course-a"],
+      "mapping": {
+        "course-a": {"scope": "textbook", "sections": ["A.2"], "sourceIds": ["synthetic-a"]}
+      }
+    }
+  ]
+}

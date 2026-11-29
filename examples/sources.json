@@ -1,0 +1,16 @@
+{
+  "notice": "仅用于演示数据结构，所有课程、章节与来源均为合成数据，不表示真实教材事实。",
+  "sources": [
+    {"id": "synthetic-a", "title": "虚构课程 A 的合成目录", "type": "synthetic"},
+    {"id": "synthetic-b", "title": "虚构课程 B 的合成目录", "type": "synthetic"}
+  ],
+  "sectionCoverage": {
+    "course-a": [
+      {"section": "A.1", "topicIds": ["common-factor"]},
+      {"section": "A.2", "topicIds": ["difference-of-squares"]}
+    ],
+    "course-b": [
+      {"section": "B.1", "topicIds": ["common-factor"]}
+    ]
+  }
+}

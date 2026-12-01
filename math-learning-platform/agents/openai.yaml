@@ -1,4 +1,4 @@
 interface:
   display_name: "数学学习平台搭建与维护"
-  short_description: "从教材版本核对到题库、掌握进度、错题清单和网站发布的完整流程"
-  default_prompt: "使用 $math-learning-platform，按指定教材搭建或维护数学学习平台，保留真实记录并说明核验范围。"
+  short_description: "核对教材，导入或检索原题，搭建在线作答、学习进度与错题清单"
+  default_prompt: "使用 $math-learning-platform，按指定教材搭建或维护数学学习平台；有原题就导入，没有则先检索原题，支持在线作答并保留历史。"
